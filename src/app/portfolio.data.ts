@@ -46,8 +46,8 @@ export const PROJECTS: Project[] = [
   },
   {
     number: '03',
-    title: 'YOUR NEXT PROJECT',
-    text: 'Add the description of your next project here and link it to its GitHub repository.',
-    stack: ['Java', 'Spring Boot'],
+    title: 'FINANCIAL PLATFORM',
+    text: 'A financial platform that allows users to manage their accounts, transactions and investments.',
+    stack: ['Java', 'Spring Boot', 'Angular', 'PostgreSQL'],
   },
 ];
