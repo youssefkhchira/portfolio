@@ -34,19 +34,19 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     number: '01',
-    title: 'FULL STACK APP',
+    title: 'FULL STACK APPs',
     text: 'REST APIs built with Spring Boot, consumed by an Angular single page application.',
     stack: ['Spring Boot', 'Java', 'Angular'],
   },
   {
     number: '02',
-    title: 'REACTIVE DASHBOARD',
+    title: 'REACTIVE INTERFACEs',
     text: 'A live dashboard that streams and transforms data with RxJS operators.',
     stack: ['Angular', 'RxJS'],
   },
   {
     number: '03',
-    title: 'FINANCIAL PLATFORM',
+    title: 'FINANCIAL PLATFORMs',
     text: 'A financial platform that allows users to manage their accounts, transactions and investments.',
     stack: ['Java', 'Spring Boot', 'Angular', 'PostgreSQL'],
   },
